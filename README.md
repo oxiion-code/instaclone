@@ -2,6 +2,7 @@
 
 A modern Instagram-style feed built with Flutter using clean architecture, BLoC state management, and modular design.
 Focuses on smooth UI, scalable structure, and production-ready patterns.
+![InstaClone Feed Screenshot](assets/icon/insta.png)
 
 ✨ Features
 
@@ -26,7 +27,7 @@ Focuses on smooth UI, scalable structure, and production-ready patterns.
 🧠 Architecture Overview
 
 Project follows a feature-first clean structure:
-
+```text
 lib/
 ├── core/
 │   ├── theme/
@@ -34,33 +35,30 @@ lib/
 │   └── utils/
 │       └── app_snack_bar.dart
 │
-├
-│
 └── presentation/
-└── feed/
-├── bloc/
-│   ├── feed_bloc.dart
-│   ├── feed_event.dart
-│   └── feed_state.dart
-│
-├── model/
-│   ├── post.dart
-│   └── story_data.dart
-│
-├── repositories/
-│   └── post_repository.dart
-│
-├── screens/
-│   └── home_feed_screen.dart
-│
-└── widgets/
-├── post_card.dart
-├── bottom_bar.dart
-├── dot_indicator.dart
-├── pinch_zoom_overlay.dart
-└── post_actions.dart
-🎯 Layer Responsibilities
-🔹 Core
+    └── feed/
+        ├── bloc/
+        │   ├── feed_bloc.dart
+        │   ├── feed_event.dart
+        │   └── feed_state.dart
+        │
+        ├── model/
+        │   ├── post.dart
+        │   └── story_data.dart
+        │
+        ├── repositories/
+        │   └── post_repository.dart
+        │
+        ├── screens/
+        │   └── home_feed_screen.dart
+        │
+        └── widgets/
+            ├── post_card.dart
+            ├── post_actions.dart
+            ├── dot_indicator.dart
+            ├── pinch_zoom_overlay.dart
+            └── bottom_bar.dart
+```
 
 Reusable app-wide utilities and configuration.
 
